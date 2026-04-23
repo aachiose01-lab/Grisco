@@ -1,0 +1,176 @@
+/* ==========================================================
+   GRISCO - Layout Components
+   Header, Navigation, Grid Systems
+   ========================================================== */
+
+/* Glass Header */
+.site-header {
+  position: fixed;
+  top: 0; left: 0; right: 0;
+  z-index: 100;
+  height: 78px;
+  padding: 0 42px;
+  background: rgba(245, 242, 236, 0.35);
+  backdrop-filter: blur(18px) saturate(115%);
+  -webkit-backdrop-filter: blur(18px) saturate(115%);
+  transition: background 0.4s ease;
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  align-items: center;
+}
+
+/* Page tint variants */
+body[data-theme="mix"] .site-header { background: rgba(210, 200, 185, 0.38); }
+body[data-theme="warm"] .site-header { background: rgba(212, 180, 107, 0.32); }
+body[data-theme="cool"] .site-header { background: rgba(140, 160, 175, 0.30); }
+
+/* Header sections */
+.header-left {
+  display: flex;
+  align-items: center;
+  gap: 26px;
+  min-width: 0;
+  padding-left: 6px;
+}
+
+.material-nav {
+  justify-self: center;
+  display: grid;
+  grid-template-columns: minmax(0,1fr) auto minmax(0,1fr);
+  align-items: center;
+  column-gap: 14px;
+  width: min(520px, 100%);
+  white-space: nowrap;
+  opacity: .92;
+}
+
+.material-nav .divider {
+  justify-self: center;
+  opacity: .45;
+}
+
+.header-right {
+  justify-self: end;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding-right: 18px;
+}
+
+/* Logo */
+.logo {
+  display: inline-flex;
+  align-items: center;
+}
+
+.site-header .logo img {
+  height: 92px !important;
+  width: auto !important;
+  display: block !important;
+  filter: drop-shadow(0 6px 16px rgba(0,0,0,.22));
+}
+
+/* Navigation links */
+.top-link {
+  font-family: var(--sans);
+  font-size: 13px;
+  letter-spacing: 0.28em;
+  text-transform: uppercase;
+  color: rgba(20, 22, 24, 0.85);
+  opacity: .82;
+  position: relative;
+  padding: 10px 2px;
+  transition: opacity .25s ease, transform .25s ease;
+}
+
+.top-link:hover { opacity: 1; }
+
+.top-link::after {
+  content: "";
+  position: absolute;
+  left: 0; right: 0;
+  bottom: 6px;
+  height: 1px;
+  background: rgba(18,21,22,.34);
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform .26s ease;
+}
+
+.top-link:hover::after { transform: scaleX(1); }
+
+.header-right .top-link::after { transform-origin: right; }
+
+.top-link.active,
+.top-link[aria-current="page"] { opacity: 1; }
+
+/* Material links */
+.material-link {
+  font-family: var(--sans);
+  font-size: 13px;
+  letter-spacing: .26em;
+  text-transform: uppercase;
+  opacity: .86;
+  position: relative;
+  padding: 10px;
+  transition: opacity .25s ease, transform .25s ease;
+  display: block;
+  text-align: center;
+}
+
+.material-link:hover { opacity: 1; }
+
+.material-link.active,
+.material-link[aria-current="page"] { opacity: 1; }
+
+body[data-theme="warm"] .material-link.active,
+body[data-theme="warm"] .material-link[aria-current="page"] { color: var(--warm); }
+
+body[data-theme="cool"] .material-link.active,
+body[data-theme="cool"] .material-link[aria-current="page"] { color: var(--cool); }
+
+body[data-theme="mix"] .material-link.active,
+body[data-theme="mix"] .material-link[aria-current="page"] { color: var(--warm); }
+
+/* Mobile menu button */
+.menu-btn {
+  display: none;
+  font-size: 26px;
+  background: transparent;
+  border: none;
+  color: var(--ink);
+  opacity: .75;
+}
+
+/* Language Switcher */
+.lang-switcher {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-right: 1.5rem;
+}
+
+.lang-btn {
+  background: none;
+  border: none;
+  color: var(--ink-2);
+  font-size: 0.875rem;
+  font-weight: 500;
+  letter-spacing: 0.05em;
+  cursor: pointer;
+  padding: 0.25rem 0.5rem;
+  transition: color 0.2s ease;
+  text-transform: uppercase;
+}
+
+.lang-btn:hover { color: var(--ink); }
+
+.lang-btn.active {
+  color: var(--ink);
+  font-weight: 600;
+}
+
+.lang-divider {
+  color: var(--ink-2);
+  font-size: 0.875rem;
+}

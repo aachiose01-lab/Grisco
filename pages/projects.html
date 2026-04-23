@@ -1,0 +1,827 @@
+<!DOCTYPE html>
+
+<html lang="ro">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+
+<!-- SEO Meta Tags -->
+<title>Our Projects Portfolio | Hardwood & Concrete Installations - Grisco</title>
+<meta name="description" content="Browse our portfolio of completed hardwood and concrete flooring projects. Residential and commercial installations showcasing premium craftsmanship."/>
+<meta name="keywords" content="flooring projects, hardwood installations, concrete projects, portfolio, completed works, case studies"/>
+<meta name="robots" content="index, follow"/>
+
+<!-- Open Graph -->
+<meta property="og:type" content="website"/>
+<meta property="og:title" content="Projects Portfolio - Grisco"/>
+<meta property="og:description" content="Explore our completed hardwood and concrete flooring installations."/>
+<meta property="og:url" content="https://grisco.com/pages/projects.html"/>
+
+<link href="../grisco-assets/css/styles.min.css" rel="stylesheet"/>
+<script src="../grisco-assets/js/i18n.js"></script>
+</head>
+<body data-theme="mix" data-page="projects">
+<!-- Site Header (logo + primary nav) -->
+<header class="site-header">
+<div class="header-left">
+<a aria-label="Grisco Home" class="logo" href="../index.html">
+<img alt="Grisco" src="../Assets/images/GriscoLogo9.png"/>
+</a>
+<a aria-current="page" class="top-link active" href="projects.html">Projects</a>
+</div>
+<nav aria-label="Materials" class="material-nav">
+<a class="material-link" href="hardwood.html">Hardwood</a>
+<span aria-hidden="true" class="divider">|</span>
+<a class="material-link" href="concrete.html">Concrete</a>
+</nav>
+<div class="header-right">
+<div id="lang-switcher" class="lang-switcher" aria-label="Language selector"></div>
+<a class="top-link" href="contact.html">Contact</a>
+<button aria-label="Open menu" class="menu-btn" type="button">☰</button>
+</div>
+</header>
+  <!-- Filter Indicator -->
+  <div id="filterIndicator" class="filter-indicator filter-all">
+    <span data-i18n="projects.filter_showing">Showing</span>: <span id="filterText" data-i18n="projects.filter_all">All Projects</span>
+  </div>
+
+
+<!-- Page Content -->
+<main>
+
+<!-- Breadcrumbs -->
+<nav class="crumbs is-top" aria-label="Breadcrumb">
+  <div class="crumbs-inner">
+    <a href="../index.html">Home</a>
+    <span class="crumb-sep" aria-hidden="true">/</span>
+    <span aria-current="page">Projects</span>
+  </div>
+</nav>
+<!-- Focus Gate (first interaction: choose a narrative) -->
+<section class="section proj-gate-section" aria-label="Choose focus">
+  <div class="section-inner">
+    <div class="proj-gate" id="projGate" data-choice="">
+      <button class="gate-card gate-hardwood" type="button" data-choice="hardwood" aria-label="Hardwood focused work">
+        <div class="gate-cover" aria-hidden="true"></div>
+        <div class="gate-overlay" aria-hidden="true"></div>
+        <div class="gate-text">
+          <div class="gate-kicker">Hardwood focused work</div>
+          <div class="gate-title">Hardwood</div>
+          <div class="gate-sub">Timeless warmth · refined grain · museum-level finish</div>
+        </div>
+      </button>
+
+      <button class="gate-card gate-concrete" type="button" data-choice="concrete" aria-label="Concrete focused work">
+        <div class="gate-cover" aria-hidden="true"></div>
+        <div class="gate-overlay" aria-hidden="true"></div>
+        <div class="gate-text">
+          <div class="gate-kicker">Concrete focused work</div>
+          <div class="gate-title">Concrete</div>
+          <div class="gate-sub">Architectural surfaces · controlled texture · quiet precision</div>
+        </div>
+      </button>
+    </div>
+  </div>
+</section>
+
+<!-- Projects Index (unfolds after choosing; keep minimal / curated) -->
+<section class="section projects-section is-locked" id="projectsSection" aria-label="Projects">
+  <div class="projects-story" aria-hidden="true"></div>
+
+  <div class="section-inner">
+    <h2 class="projects-kicker">Selected work</h2>
+    <p class="projects-lead">
+      One project at a time — open a project for a fullscreen gallery.
+    </p>
+
+    <!-- Filter state + cross navigation -->
+    <div class="projects-tools" aria-label="Projects navigation">
+      <div class="projects-focus" id="projectsFocus">Choose a focus above.</div>
+      <div class="projects-actions">
+        <a class="end-link" id="focusSwap" href="projects.html">See other material projects</a>
+<a class="end-link" href="contact.html#contact-form">Contact</a>
+      </div>
+    </div>
+
+    <!-- List is rendered by the script below. -->
+    <div id="projectsList" class="projects-list" aria-live="polite"></div>
+  </div>
+</section>
+</main>
+
+<!-- Fullscreen Project Overlay (gallery + optional details) -->
+<div class="proj-overlay" id="projOverlay" aria-hidden="true" role="dialog" aria-label="Project details">
+  <div class="proj-overlay-scrim" data-close="true" aria-hidden="true"></div>
+
+  <div class="proj-shell" role="document">
+    <header class="proj-head">
+      <div class="proj-head-left">
+        <div class="proj-type" id="projType">—</div>
+        <h2 class="proj-title" id="projTitle">—</h2>
+        <div class="proj-meta" id="projMeta"></div>
+      </div>
+
+      <div class="proj-head-right">
+        <button class="proj-btn" type="button" id="projPrev" aria-label="Previous image">←</button>
+        <div class="proj-count" id="projCount">1 / 1</div>
+        <button class="proj-btn" type="button" id="projNext" aria-label="Next image">→</button>
+        <button class="proj-close" type="button" id="projClose" aria-label="Close">✕</button>
+      </div>
+    </header>
+
+    <div class="proj-stage" aria-label="Project gallery">
+      <img id="projImg" class="proj-img" loading="lazy" alt="" />
+    </div>
+
+    <details class="proj-details" id="projDetails">
+      <summary>Details</summary>
+      <div class="proj-details-body" id="projDetailsBody"></div>
+    </details>
+  </div>
+</div>
+
+<footer class="site-footer" role="contentinfo">
+  <div class="footer-inner">
+    <div class="footer-block footer-brand">
+      <div class="footer-wordmark" data-i18n="footer.wordmark">Grisco</div>
+      <p class="footer-note" data-i18n="footer.note">Hardwood floors and architectural concrete panels, specified for refined interiors.</p>
+    </div>
+
+    <div class="footer-block footer-contact" data-i18n-aria="footer.contact_details_aria">
+      <div class="footer-title" data-i18n="footer.contact_title">Contact</div>
+      <p class="footer-line"><span class="footer-label" data-i18n="footer.contact_address_label">Address</span> <span data-i18n="footer.contact_address">Strada Grigore Gafencu 78 - 84, vila F2</span></p>
+      <p class="footer-line"><span class="footer-label" data-i18n="footer.contact_phone_label">Phone</span> <a href="tel:+40745517538" data-i18n="footer.contact_phone">+40 745 517 538</a></p>
+      <p class="footer-line"><span class="footer-label" data-i18n="footer.contact_email_label">Email</span> <a href="mailto:contact@grisco.ro" data-i18n="footer.contact_email">contact@grisco.ro</a></p>
+    </div>
+
+    <div class="footer-block footer-links" data-i18n-aria="footer.links_aria">
+      <div class="footer-title" data-i18n="footer.links_title">Explore</div>
+      <a class="footer-link" href="projects.html" data-i18n="footer.link_projects">Projects</a>
+      <a class="footer-link" href="hardwood.html" data-i18n="footer.link_hardwood">Hardwood</a>
+      <a class="footer-link" href="concrete.html" data-i18n="footer.link_concrete">Concrete</a>
+      <a class="footer-link" href="contact.html" data-i18n="footer.link_contact">Contact</a>
+    </div>
+  </div>
+
+  <!-- Social Media Links -->
+  <div class="footer-social">
+    <a href="https://www.instagram.com/grisco.ro" aria-label="Instagram" target="_blank" rel="noopener">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square" stroke-linejoin="miter"><rect x="2" y="2" width="20" height="20"/><circle cx="12" cy="12" r="4"/><circle cx="18" cy="6" r="1"/></svg>
+    </a>
+    <a href="https://www.facebook.com/grisco.ro" aria-label="Facebook" target="_blank" rel="noopener">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square" stroke-linejoin="miter"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+    </a>
+    <a href="https://www.linkedin.com/company/grisco" aria-label="LinkedIn" target="_blank" rel="noopener">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square" stroke-linejoin="miter"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+    </a>
+  </div>
+
+  <div class="footer-bottom">
+    <span data-i18n="footer.copyright">© 2026 Grisco. All rights reserved.</span>
+  </div>
+</footer>
+
+<!-- Page Scripts (projects only) -->
+<script>
+(function () {
+  /**
+   * PROJECTS DATA
+   * - Keep link pathways the same.
+   * - Images live under: Assets/projects/<project-id>/...
+   * - Index stays minimalist: ONE cover per project (no clustering).
+   */
+  const PROJECTS = [
+  {
+    "id": "apartament-gafencu",
+    "title": "Apartament Gafencu",
+    "type": "concrete",
+    "location": "",
+    "year": "",
+    "cover": "../Assets/projects/apartament-gafencu/cover.webp",
+    "images": [
+      "../Assets/projects/apartament-gafencu/01.webp",
+      "../Assets/projects/apartament-gafencu/02.webp",
+      "../Assets/projects/apartament-gafencu/03.webp",
+      "../Assets/projects/apartament-gafencu/04.webp",
+      "../Assets/projects/apartament-gafencu/05.webp",
+      "../Assets/projects/apartament-gafencu/06.webp",
+      "../Assets/projects/apartament-gafencu/07.webp",
+      "../Assets/projects/apartament-gafencu/08.webp",
+      "../Assets/projects/apartament-gafencu/09.webp",
+      "../Assets/projects/apartament-gafencu/cover.webp"
+    ],
+    "notes": ""
+  },
+  {
+    "id": "casa-dp",
+    "title": "Casa DP",
+    "type": "concrete",
+    "location": "",
+    "year": "",
+    "cover": "../Assets/projects/casa-dp/cover.webp",
+    "images": [
+      "../Assets/projects/casa-dp/01.webp",
+      "../Assets/projects/casa-dp/02.webp",
+      "../Assets/projects/casa-dp/03.webp",
+      "../Assets/projects/casa-dp/04.webp",
+      "../Assets/projects/casa-dp/05.webp",
+      "../Assets/projects/casa-dp/06.webp",
+      "../Assets/projects/casa-dp/07.webp",
+      "../Assets/projects/casa-dp/08.webp",
+      "../Assets/projects/casa-dp/09.webp",
+      "../Assets/projects/casa-dp/cover.webp"
+    ],
+    "notes": ""
+  },
+  {
+    "id": "casa-ds",
+    "title": "Casa DS",
+    "type": "concrete",
+    "location": "",
+    "year": "",
+    "cover": "../Assets/projects/casa-ds/cover.webp",
+    "images": [
+      "../Assets/projects/casa-ds/01.webp",
+      "../Assets/projects/casa-ds/02.webp",
+      "../Assets/projects/casa-ds/03.webp",
+      "../Assets/projects/casa-ds/04.webp",
+      "../Assets/projects/casa-ds/05.webp",
+      "../Assets/projects/casa-ds/06.webp",
+      "../Assets/projects/casa-ds/07.webp",
+      "../Assets/projects/casa-ds/08.webp",
+      "../Assets/projects/casa-ds/09.webp",
+      "../Assets/projects/casa-ds/cover.webp"
+    ],
+    "notes": ""
+  },
+  {
+    "id": "casa-dumbrava",
+    "title": "Casa Dumbrava",
+    "type": "concrete",
+    "location": "",
+    "year": "",
+    "cover": "../Assets/projects/casa-dumbrava/cover.webp",
+    "images": [
+      "../Assets/projects/casa-dumbrava/01.webp",
+      "../Assets/projects/casa-dumbrava/02.webp",
+      "../Assets/projects/casa-dumbrava/03.webp",
+      "../Assets/projects/casa-dumbrava/04.webp",
+      "../Assets/projects/casa-dumbrava/05.webp",
+      "../Assets/projects/casa-dumbrava/06.webp",
+      "../Assets/projects/casa-dumbrava/07.webp",
+      "../Assets/projects/casa-dumbrava/08.webp",
+      "../Assets/projects/casa-dumbrava/09.webp",
+      "../Assets/projects/casa-dumbrava/cover.webp"
+    ],
+    "notes": ""
+  },
+  {
+    "id": "casa-sp",
+    "title": "Casa SP",
+    "type": "concrete",
+    "location": "",
+    "year": "",
+    "cover": "../Assets/projects/casa-sp/cover.webp",
+    "images": [
+      "../Assets/projects/casa-sp/01.webp",
+      "../Assets/projects/casa-sp/02.webp",
+      "../Assets/projects/casa-sp/03.webp",
+      "../Assets/projects/casa-sp/04.webp",
+      "../Assets/projects/casa-sp/05.webp",
+      "../Assets/projects/casa-sp/06.webp",
+      "../Assets/projects/casa-sp/07.webp",
+      "../Assets/projects/casa-sp/08.webp",
+      "../Assets/projects/casa-sp/09.webp",
+      "../Assets/projects/casa-sp/10.webp",
+      "../Assets/projects/casa-sp/11.webp",
+      "../Assets/projects/casa-sp/12.webp",
+      "../Assets/projects/casa-sp/13.webp",
+      "../Assets/projects/casa-sp/cover.webp"
+    ],
+    "notes": ""
+  },
+  {
+    "id": "stalgen-oak-m10-hvar-fog",
+    "title": "Stälgen — Oak M10 Hvar Fog",
+    "type": "hardwood",
+    "location": "",
+    "year": "",
+    "cover": "../Assets/projects/stalgen-oak-m10-hvar-fog/cover.webp",
+    "images": [
+      "../Assets/projects/stalgen-oak-m10-hvar-fog/01.webp",
+      "../Assets/projects/stalgen-oak-m10-hvar-fog/02.webp",
+      "../Assets/projects/stalgen-oak-m10-hvar-fog/03.webp",
+      "../Assets/projects/stalgen-oak-m10-hvar-fog/04.webp",
+      "../Assets/projects/stalgen-oak-m10-hvar-fog/05.webp",
+      "../Assets/projects/stalgen-oak-m10-hvar-fog/06.webp",
+      "../Assets/projects/stalgen-oak-m10-hvar-fog/07.webp",
+      "../Assets/projects/stalgen-oak-m10-hvar-fog/08.webp",
+      "../Assets/projects/stalgen-oak-m10-hvar-fog/09.webp",
+      "../Assets/projects/stalgen-oak-m10-hvar-fog/10.webp",
+      "../Assets/projects/stalgen-oak-m10-hvar-fog/11.webp",
+      "../Assets/projects/stalgen-oak-m10-hvar-fog/12.webp",
+      "../Assets/projects/stalgen-oak-m10-hvar-fog/13.webp",
+      "../Assets/projects/stalgen-oak-m10-hvar-fog/14.webp",
+      "../Assets/projects/stalgen-oak-m10-hvar-fog/cover.webp"
+    ],
+    "notes": ""
+  },
+  {
+    "id": "stalgen-oak-m3-telc-fog",
+    "title": "Stälgen — Oak M3 Telc Fog",
+    "type": "hardwood",
+    "location": "",
+    "year": "",
+    "cover": "../Assets/projects/stalgen-oak-m3-telc-fog/cover.webp",
+    "images": [
+      "../Assets/projects/stalgen-oak-m3-telc-fog/01.webp",
+      "../Assets/projects/stalgen-oak-m3-telc-fog/02.webp",
+      "../Assets/projects/stalgen-oak-m3-telc-fog/03.webp",
+      "../Assets/projects/stalgen-oak-m3-telc-fog/04.webp",
+      "../Assets/projects/stalgen-oak-m3-telc-fog/05.webp",
+      "../Assets/projects/stalgen-oak-m3-telc-fog/06.webp",
+      "../Assets/projects/stalgen-oak-m3-telc-fog/07.webp",
+      "../Assets/projects/stalgen-oak-m3-telc-fog/08.webp",
+      "../Assets/projects/stalgen-oak-m3-telc-fog/09.webp",
+      "../Assets/projects/stalgen-oak-m3-telc-fog/cover.webp"
+    ],
+    "notes": ""
+  },
+  {
+    "id": "stalgen-oak-natural-clear",
+    "title": "Stälgen — Oak Natural Clear",
+    "type": "hardwood",
+    "location": "",
+    "year": "",
+    "cover": "../Assets/projects/stalgen-oak-natural-clear/cover.webp",
+    "images": [
+      "../Assets/projects/stalgen-oak-natural-clear/01.webp",
+      "../Assets/projects/stalgen-oak-natural-clear/02.webp",
+      "../Assets/projects/stalgen-oak-natural-clear/03.webp",
+      "../Assets/projects/stalgen-oak-natural-clear/04.webp",
+      "../Assets/projects/stalgen-oak-natural-clear/05.webp",
+      "../Assets/projects/stalgen-oak-natural-clear/06.webp",
+      "../Assets/projects/stalgen-oak-natural-clear/07.webp",
+      "../Assets/projects/stalgen-oak-natural-clear/08.webp",
+      "../Assets/projects/stalgen-oak-natural-clear/09.webp",
+      "../Assets/projects/stalgen-oak-natural-clear/cover.webp"
+    ],
+    "notes": ""
+  },
+  {
+    "id": "stalgen-oak-natural-white",
+    "title": "Stälgen — Oak Natural White",
+    "type": "hardwood",
+    "location": "",
+    "year": "",
+    "cover": "../Assets/projects/stalgen-oak-natural-white/cover.webp",
+    "images": [
+      "../Assets/projects/stalgen-oak-natural-white/01.webp",
+      "../Assets/projects/stalgen-oak-natural-white/02.webp",
+      "../Assets/projects/stalgen-oak-natural-white/03.webp",
+      "../Assets/projects/stalgen-oak-natural-white/04.webp",
+      "../Assets/projects/stalgen-oak-natural-white/05.webp",
+      "../Assets/projects/stalgen-oak-natural-white/06.webp",
+      "../Assets/projects/stalgen-oak-natural-white/07.webp",
+      "../Assets/projects/stalgen-oak-natural-white/08.webp",
+      "../Assets/projects/stalgen-oak-natural-white/09.webp",
+      "../Assets/projects/stalgen-oak-natural-white/cover.webp"
+    ],
+    "notes": ""
+  },
+  {
+    "id": "stalgen-oak-smoked-clear-oil",
+    "title": "Stälgen — Oak Smoked Clear Oil",
+    "type": "hardwood",
+    "location": "",
+    "year": "",
+    "cover": "../Assets/projects/stalgen-oak-smoked-clear-oil/cover.webp",
+    "images": [
+      "../Assets/projects/stalgen-oak-smoked-clear-oil/01.webp",
+      "../Assets/projects/stalgen-oak-smoked-clear-oil/02.webp",
+      "../Assets/projects/stalgen-oak-smoked-clear-oil/03.webp",
+      "../Assets/projects/stalgen-oak-smoked-clear-oil/04.webp",
+      "../Assets/projects/stalgen-oak-smoked-clear-oil/05.webp",
+      "../Assets/projects/stalgen-oak-smoked-clear-oil/06.webp",
+      "../Assets/projects/stalgen-oak-smoked-clear-oil/07.webp",
+      "../Assets/projects/stalgen-oak-smoked-clear-oil/08.webp",
+      "../Assets/projects/stalgen-oak-smoked-clear-oil/09.webp",
+      "../Assets/projects/stalgen-oak-smoked-clear-oil/cover.webp"
+    ],
+    "notes": ""
+  }
+];
+
+  // -------------------- DOM refs --------------------
+  const gate = document.getElementById("projGate");
+  const section = document.getElementById("projectsSection");
+  const list = document.getElementById("projectsList");
+  const focusEl = document.getElementById("projectsFocus");
+  const focusSwap = document.getElementById("focusSwap");
+const overlay = document.getElementById("projOverlay");
+  const imgEl = document.getElementById("projImg");
+  const titleEl = document.getElementById("projTitle");
+  const typeEl = document.getElementById("projType");
+  const metaEl = document.getElementById("projMeta");
+  const countEl = document.getElementById("projCount");
+  const detailsWrap = document.getElementById("projDetails");
+  const detailsBody = document.getElementById("projDetailsBody");
+
+  const btnPrev = document.getElementById("projPrev");
+  const btnNext = document.getElementById("projNext");
+  const btnClose = document.getElementById("projClose");
+
+  if (!gate || !section || !list || !overlay || !imgEl) return;
+
+  let current = null;
+  let index = 0;
+  let lastFocus = null;
+
+  // -------------------- labels --------------------
+  function tagLabel(type) {
+    if (type === "hardwood") return "Hardwood";
+    if (type === "concrete") return "Concrete";
+    return "All projects";
+  }
+
+  function safeText(s) {
+    return (s == null ? "" : String(s));
+  }
+
+  // -------------------- focus gate --------------------
+  function pickCoverFor(type) {
+    const first = PROJECTS.find(p => p.type === type && p.cover);
+    return first ? first.cover : "";
+  }
+
+  function applyGateCovers() {
+    const c = gate.querySelector(".gate-concrete .gate-cover");
+    const h = gate.querySelector(".gate-hardwood .gate-cover");
+    if (c) c.style.backgroundImage = `url('${pickCoverFor("concrete")}')`;
+    if (h) h.style.backgroundImage = `url('${pickCoverFor("hardwood")}')`;
+  }
+
+  function setTools(choice){
+    if (!focusEl) return;
+
+    if (choice === "hardwood") {
+      focusEl.textContent = "Showing: Hardwood projects";
+      if (focusSwap) { focusSwap.textContent = "See concrete projects"; focusSwap.href = "projects.html?focus=concrete"; }
+    } else if (choice === "concrete") {
+      focusEl.textContent = "Showing: Concrete projects";
+      if (focusSwap) { focusSwap.textContent = "See hardwood projects"; focusSwap.href = "projects.html?focus=hardwood"; }
+    } else {
+      focusEl.textContent = "Showing: All projects";
+      if (focusSwap) { focusSwap.textContent = "Choose a focus"; focusSwap.href = "#projGate"; }
+    }
+}
+
+  function setChoice(choice, opts = {}) {
+    gate.dataset.choice = choice;
+    document.body.dataset.focus = choice;
+
+    // Palette shift: borrow the page-level tint language
+    document.body.dataset.theme = (choice === "concrete") ? "cool" : "warm";
+
+    // Unlock story below
+    section.classList.remove("is-locked");
+
+    // Render filtered projects
+    render(choice);
+    setTools(choice);
+
+    // Keep URL shareable (no reload)
+    try {
+      const url = new URL(window.location.href);
+      if (choice === "hardwood" || choice === "concrete") {
+        url.searchParams.set("focus", choice);
+      } else {
+        url.searchParams.delete("focus");
+      }
+      window.history.replaceState({}, "", url);
+    } catch (e) {}
+
+    // Scroll to the unfolding point (subtle, not jumpy)
+    if (!opts.silent) {
+      requestAnimationFrame(() => {
+        section.scrollIntoView({ behavior: "smooth", block: "start" });
+      });
+    }
+  }
+
+
+  const MOTION = {
+    gateAnimMs: 780,
+    scrollMs: 900,
+    overlapMs: 180
+  };
+
+  function easeInOutCubic(t){
+    return t < 0.5 ? 4*t*t*t : 1 - Math.pow(-2*t + 2, 3)/2;
+  }
+
+  function getHeaderOffset(){
+    const header = document.querySelector(".site-header");
+    const h = header ? header.getBoundingClientRect().height : 78;
+    return Math.round(h + 14);
+  }
+
+  function smoothScrollToY(targetY, duration){
+    return new Promise((resolve) => {
+      const startY = window.scrollY || window.pageYOffset || 0;
+      const delta = targetY - startY;
+
+      if (duration <= 0 || Math.abs(delta) < 2){
+        window.scrollTo(0, targetY);
+        resolve();
+        return;
+      }
+
+      const start = performance.now();
+      function step(now){
+        const t = Math.min(1, (now - start) / duration);
+        const eased = easeInOutCubic(t);
+        window.scrollTo(0, Math.round(startY + delta * eased));
+        if (t < 1) requestAnimationFrame(step);
+        else resolve();
+      }
+      requestAnimationFrame(step);
+    });
+  }
+
+  function scrollToEl(el, duration, block="start"){
+    const rect = el.getBoundingClientRect();
+    const headerOffset = getHeaderOffset();
+    const y = window.scrollY + rect.top - (block === "start" ? headerOffset : 0);
+    return smoothScrollToY(Math.max(0, y), duration);
+  }
+
+
+function playGateAnim(next){
+    // CSS watches this attribute to force the direction-specific keyframes.
+    gate.dataset.anim = next;
+    // clear after the animation window so future swaps still fire
+    window.setTimeout(() => {
+      if (gate && gate.dataset) delete gate.dataset.anim;
+    }, MOTION.gateAnimMs + 140);
+  }
+
+
+  gate.addEventListener("click", (e) => {
+    const btn = e.target.closest("[data-choice]");
+    if (!btn) return;
+    const choice = btn.getAttribute("data-choice");
+    if (!(choice === "concrete" || choice === "hardwood")) return;
+
+    const reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+    // Let the chooser animation read first, then scroll down.
+    playGateAnim(choice);
+
+    setChoice(choice, { silent: true });
+
+    const delay = reduced ? 0 : Math.max(0, MOTION.gateAnimMs - MOTION.overlapMs);
+    window.setTimeout(() => {
+      if (reduced) { section.scrollIntoView({ behavior: "auto", block: "start" }); } else { scrollToEl(section, MOTION.scrollMs, "start"); }
+    }, delay);
+  });
+
+// Cross-navigation: swap material focus as a single smooth sequence:
+  // scroll up → animate directionally → scroll down to list.
+  if (focusSwap) {
+    focusSwap.addEventListener("click", async (e) => {
+      const href = focusSwap.getAttribute("href") || "";
+      let next = "";
+
+      // Parse href like projects.html?focus=hardwood|concrete
+      try {
+        const u = new URL(href, window.location.href);
+        next = u.searchParams.get("focus") || "";
+      } catch (err) {
+        // ignore
+      }
+
+      if (!(next === "hardwood" || next === "concrete")) return;
+
+      e.preventDefault();
+
+      const reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+      // Step 1: bring chooser into view
+      if (reduced) {
+        gate.scrollIntoView({ behavior: "auto", block: "start" });
+      } else {
+        await scrollToEl(gate, 700, "start");
+      }
+
+      // Step 2: trigger directional gate pull and update focus
+      const currentChoice = gate.dataset.choice || "";
+      playGateAnim(next);
+
+      if (currentChoice === next) {
+        gate.dataset.choice = "";
+        document.body.dataset.focus = "";
+        document.body.dataset.theme = "mix";
+        if (reduced) {
+          setChoice(next, { silent: true });
+        } else {
+          await new Promise((r) => setTimeout(r, 60));
+          setChoice(next, { silent: true });
+        }
+      } else {
+        setChoice(next, { silent: true });
+      }
+
+      // Step 3: glide down to projects as the last part of the same motion
+      const downDelay = reduced ? 0 : Math.max(0, MOTION.gateAnimMs - MOTION.overlapMs);
+      if (downDelay) await new Promise((r) => setTimeout(r, downDelay));
+
+      if (reduced) {
+        section.scrollIntoView({ behavior: "auto", block: "start" });
+      } else {
+        await scrollToEl(section, MOTION.scrollMs, "start");
+      }
+    });
+  }
+
+
+  // -------------------- render index --------------------
+  function render(filterType) {
+    list.innerHTML = "";
+    const items = PROJECTS.filter(p => (filterType ? p.type === filterType : true));
+
+    items.forEach((p) => {
+      const btn = document.createElement("button");
+      btn.type = "button";
+      btn.className = `proj-row proj-${p.type || "all"}`;
+      btn.setAttribute("data-id", p.id);
+
+      btn.innerHTML = `
+        <div class="proj-cover" style="background-image:url('${p.cover}')" aria-hidden="true"></div>
+        <div class="proj-text">
+          <div class="proj-tag">${tagLabel(p.type)}</div>
+          <h3 class="proj-name">${safeText(p.title)}</h3>
+          <div class="proj-sub">${safeText(p.location)}${(p.location && p.year) ? " · " : ""}${safeText(p.year)}</div>
+          <div class="proj-open">More details</div>
+        </div>
+      `;
+
+      btn.addEventListener("click", () => openProject(p.id));
+      list.appendChild(btn);
+    });
+  }
+
+  // -------------------- overlay --------------------
+  function findProject(id) {
+    return PROJECTS.find((p) => p.id === id) || null;
+  }
+
+  function setImg(src) {
+    imgEl.style.opacity = "0";
+    const pre = new Image();
+    pre.onload = () => {
+      imgEl.src = src;
+      requestAnimationFrame(() => (imgEl.style.opacity = "1"));
+    };
+    pre.src = src;
+  }
+
+  function update() {
+    if (!current) return;
+
+    const total = (current.images && current.images.length) ? current.images.length : 1;
+    index = Math.max(0, Math.min(index, total - 1));
+
+    const src = (current.images && current.images[index]) ? current.images[index] : current.cover;
+    setImg(src);
+
+    titleEl.textContent = safeText(current.title);
+    typeEl.textContent = tagLabel(current.type);
+
+    const meta = [];
+    if (current.location) meta.push(safeText(current.location));
+    if (current.year) meta.push(safeText(current.year));
+    metaEl.textContent = meta.join(" · ");
+
+    countEl.textContent = `${index + 1} / ${total}`;
+
+    const hasNotes = !!(current.notes && String(current.notes).trim());
+    if (hasNotes) {
+      detailsWrap.style.display = "";
+      detailsBody.textContent = safeText(current.notes);
+      detailsWrap.open = false;
+    } else {
+      detailsWrap.style.display = "none";
+      detailsBody.textContent = "";
+      detailsWrap.open = false;
+    }
+  }
+
+  function openProject(id) {
+    const p = findProject(id);
+    if (!p) return;
+
+    lastFocus = document.activeElement;
+
+    current = p;
+    index = 0;
+
+    overlay.setAttribute("aria-hidden", "false");
+    overlay.classList.add("is-open");
+    document.body.classList.add("proj-lock");
+
+    update();
+    btnClose.focus();
+  }
+
+  function closeProject() {
+    overlay.setAttribute("aria-hidden", "true");
+    overlay.classList.remove("is-open");
+    document.body.classList.remove("proj-lock");
+
+    current = null;
+    index = 0;
+
+    if (lastFocus && typeof lastFocus.focus === "function") {
+      lastFocus.focus();
+    }
+  }
+
+  function step(delta) {
+    if (!current) return;
+    const total = (current.images && current.images.length) ? current.images.length : 1;
+    index = (index + delta + total) % total;
+    update();
+  }
+
+  btnPrev.addEventListener("click", () => step(-1));
+  btnNext.addEventListener("click", () => step(1));
+  btnClose.addEventListener("click", closeProject);
+
+  overlay.addEventListener("click", (e) => {
+    const scrim = e.target.closest("[data-close='true']");
+    if (scrim) closeProject();
+  });
+
+  document.addEventListener("keydown", (e) => {
+    if (!overlay.classList.contains("is-open")) return;
+
+    if (e.key === "Escape") closeProject();
+    if (e.key === "ArrowLeft") step(-1);
+    if (e.key === "ArrowRight") step(1);
+  });
+
+  // init
+  applyGateCovers();
+
+  // Deep link support: /projects.html?focus=hardwood|concrete
+  try {
+    const focus = new URLSearchParams(window.location.search).get("focus");
+    if (focus === "hardwood" || focus === "concrete") {
+      setChoice(focus, { silent: true });
+    } else {
+      setTools("");
+    }
+  } catch (e) {
+    setTools("");
+  }
+})();
+</script>
+  <!-- Sticky CTA -->
+  <a href="contact.html" class="sticky-cta" data-i18n="sticky_cta">Get a Quote</a>
+
+<script>
+// BATCH C - TASK 5: Projects Filter Indicator
+(function() {
+  const indicator = document.getElementById('filterIndicator');
+  const filterText = document.getElementById('filterText');
+  const gate = document.querySelector('.proj-gate');
+  
+  if (!indicator || !gate) return;
+
+  const observer = new MutationObserver(() => {
+    const focus = gate.getAttribute('data-choice');
+    
+    indicator.className = 'filter-indicator';
+    
+    if (focus === 'hardwood') {
+      indicator.classList.add('filter-hardwood');
+      filterText.setAttribute('data-i18n', 'projects.filter_hardwood');
+      filterText.textContent = 'Hardwood Projects';
+    } else if (focus === 'concrete') {
+      indicator.classList.add('filter-concrete');
+      filterText.setAttribute('data-i18n', 'projects.filter_concrete');
+      filterText.textContent = 'Concrete Projects';
+    } else {
+      indicator.classList.add('filter-all');
+      filterText.setAttribute('data-i18n', 'projects.filter_all');
+      filterText.textContent = 'All Projects';
+    }
+  });
+
+  observer.observe(gate, { attributes: true, attributeFilter: ['data-choice'] });
+})();
+</script>
+
+</body>
+</html>

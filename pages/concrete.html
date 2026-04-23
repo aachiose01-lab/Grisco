@@ -1,0 +1,1028 @@
+<!DOCTYPE html>
+
+<html lang="ro">
+<head>
+<!-- Page Scripts (keep order; some scripts rely on earlier DOM) -->
+<script type="importmap">
+{
+  "imports": {
+    "three": "https://unpkg.com/three@0.160.0/build/three.module.js",
+    "three/addons/": "https://unpkg.com/three@0.160.0/examples/jsm/"
+  }
+}
+</script>
+
+<script>
+  (function(){
+    // Concrete: floating hero "fly up" cue (matches index behavior)
+    function init(){
+      if (!document.body || document.body.dataset.page !== 'concrete') return;
+
+      const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+      function onScroll(){
+        if (reduced) return;
+        const y = window.scrollY || 0;
+        document.body.classList.toggle('hero-scroll', y > 12);
+      }
+
+      window.addEventListener('scroll', onScroll, { passive: true });
+      onScroll();
+    }
+
+    if (document.readyState === 'loading') {
+      document.addEventListener('DOMContentLoaded', init);
+    } else {
+      init();
+    }
+  })();
+</script>
+
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+
+<!-- SEO Meta Tags -->
+<title>Architectural Concrete Panels | Brutt Beton Finishes - Grisco</title>
+<meta name="description" content="Premium concrete flooring and wall panels. Brutt Beton architectural finishes, polished concrete, and industrial-style surfaces for modern interiors."/>
+<meta name="keywords" content="concrete panels, brutt beton, architectural concrete, polished concrete, concrete flooring, industrial finishes, modern concrete"/>
+<meta name="robots" content="index, follow"/>
+
+<!-- Open Graph -->
+<meta property="og:type" content="website"/>
+<meta property="og:title" content="Architectural Concrete Panels - Grisco"/>
+<meta property="og:description" content="Premium Brutt Beton and polished concrete solutions for contemporary spaces."/>
+<meta property="og:url" content="https://grisco.com/pages/concrete.html"/>
+
+<link href="../grisco-assets/css/styles.min.css" rel="stylesheet"/>
+<script src="../grisco-assets/js/i18n.js"></script>
+</head>
+<body data-theme="cool" data-page="concrete">
+<!-- Site Header (logo + primary nav) -->
+<header class="site-header">
+<div class="header-left">
+<a aria-label="Grisco Home" class="logo" href="../index.html">
+<img alt="Grisco" src="../Assets/images/GriscoLogo9.png"/>
+</a>
+<a class="top-link" href="projects.html">Projects</a>
+</div>
+<nav aria-label="Materials" class="material-nav">
+<a class="material-link" href="hardwood.html">Hardwood</a>
+<span aria-hidden="true" class="divider">|</span>
+<a aria-current="page" class="material-link active" href="concrete.html">Concrete</a>
+</nav>
+<div class="header-right">
+<div id="lang-switcher" class="lang-switcher" aria-label="Language selector"></div>
+<a class="top-link" href="contact.html">Contact</a>
+<button aria-label="Open menu" class="menu-btn" type="button">☰</button>
+</div>
+</header>
+  <!-- Breadcrumbs -->
+  <nav class="crumbs">
+    <div class="crumbs-inner">
+      <a href="../index.html" data-i18n="breadcrumb.home">Home</a>
+      <span class="crumb-sep">›</span>
+      <span>Concrete</span>
+    </div>
+  </nav>
+
+<!-- Page Content -->
+<main>
+
+<section class="hero">
+<video autoplay="" class="hero-video" loop="" muted="" playsinline="">
+<source src="../Assets/VideosGrisco/CementVideo.mp4" type="video/mp4"/>
+</video>
+<div aria-hidden="true" class="hero-overlay"></div>
+<div class="hero-content">
+<h1>Architectural<br/>Concrete Panels</h1>
+<p>Clean geometry, controlled texture, and precise detailing — designed for modern, refined interiors.</p>
+<a class="cta" href="contact.html#contact-form" data-i18n="concrete.hero_cta">Book a Concrete Consultation</a>
+</div>
+
+
+
+</section>
+
+
+
+
+<div class="jumpnav-wrap" aria-label="Concrete sections">
+  <nav class="jumpnav">
+    <a href="#promise" data-i18n="concrete.nav_overview">Overview</a>
+    <span class="divider" aria-hidden="true">|</span>
+    <a href="#tones">Tones</a>
+    <span class="divider" aria-hidden="true">|</span>
+    <a href="#profiles" data-i18n="concrete.nav_profiles">Profiles</a>
+    <span class="divider" aria-hidden="true">|</span>
+    <a href="#technical">Technical</a>
+    <span class="divider" aria-hidden="true">|</span>
+    <a href="contact.html#contact-form">Consultation</a>
+  </nav>
+</div>
+
+<section class="section system-section" id="lens">
+<div class="section-inner">
+<div class="system-grid">
+<div class="system-kicker" data-i18n="concrete.system_kicker">Decision lens</div>
+<div class="system-body">
+<h2 data-i18n="concrete.system_title">Choose by system.</h2>
+<p data-i18n="concrete.system_p1">Tone and profile are designed as one decision: the way light moves, the way joints read, the way scale feels.
+        Start with a tone in mass — then choose a profile for shadow and rhythm.</p>
+        <p data-i18n="concrete.system_p2">Specified for residential and commercial projects where repeatability matters — clean joints, controlled texture, and quiet alignment in every condition.</p>
+
+
+ </div>
+ </div>
+ </section>
+
+<section class="section promise-section" id="promise" aria-label="Concrete promise">
+  <div class="section-inner">
+    <div class="promise-grid" role="list">
+      <div class="promise-item" role="listitem" data-i18n="concrete.promise_1">Architectural-grade casting</div>
+      <div class="promise-item" role="listitem" data-i18n="concrete.promise_2">Color-through mineral pigments</div>
+      <div class="promise-item" role="listitem" data-i18n="concrete.promise_3">Precision-matched profiles</div>
+      <div class="promise-item" role="listitem" data-i18n="concrete.promise_4">Consistency across scale</div>
+    </div>
+  </div>
+</div>
+      
+
+
+
+</section>
+
+
+
+<section aria-label="Concrete catalogue" class="section catalog-section" id="tones">
+ <div class="section-inner">
+<header class="catalog-head">
+<h2 data-i18n="concrete.colors_title">Colors</h2>
+<p class="catalog-sub" data-i18n="concrete.colors_subtitle_full">Mineral pigments, UV resistant — curated for continuity across large surfaces.</p>
+</header>
+<div class="scroll-invite" aria-hidden="true">
+  <span class="si-line"></span>
+  <span class="si-text">Explore available tones</span>
+  <span class="si-line"></span>
+</div>
+
+
+<div id="toneRail" class="catalog-rail loop-rail" data-loop="false" aria-label="Concrete panels by tone">
+<article class="sample-card" tabindex="0"><div aria-hidden="true" class="sample-swatch" style="background-image: url('../Assets/colors/coquille.webp');"></div><h3>Coquille</h3><p>Neutral mineral beige-cream.</p></article><article class="sample-card" tabindex="0"><div aria-hidden="true" class="sample-swatch" style="background-image: url('../Assets/colors/brosse.webp');"></div><h3>Brossé</h3><p>Cool grey-silver baseline.</p></article><article class="sample-card" tabindex="0"><div aria-hidden="true" class="sample-swatch" style="background-image: url('../Assets/colors/beton.webp');"></div><h3>Béton</h3><p>Matte mid-grey, balanced.</p></article><article class="sample-card" tabindex="0"><div aria-hidden="true" class="sample-swatch" style="background-image: url('../Assets/colors/traffic.webp');"></div><h3>Traffic</h3><p>Warm earthy tone.</p></article><article class="sample-card" tabindex="0"><div aria-hidden="true" class="sample-swatch" style="background-image: url('../Assets/colors/rock.webp');"></div><h3>Rock</h3><p>Robust mineral neutral.</p></article><article class="sample-card" tabindex="0"><div aria-hidden="true" class="sample-swatch" style="background-image: url('../Assets/colors/terre.webp');"></div><h3>Terre</h3><p>Clay warmth, grounded.</p></article><article class="sample-card" tabindex="0"><div aria-hidden="true" class="sample-swatch" style="background-image: url('../Assets/colors/graphite.webp');"></div><h3>Graphite</h3><p>Graphite grey, urban.</p></article><article class="sample-card" tabindex="0"><div aria-hidden="true" class="sample-swatch" style="background-image: url('../Assets/colors/quartz.webp');"></div><h3>Quartz</h3><p>Deep mineral grey.</p></article><article class="sample-card" tabindex="0"><div aria-hidden="true" class="sample-swatch" style="background-image: url('../Assets/colors/noir.webp');"></div><h3>Noir</h3><p>Deep volcanic black.</p></article></div>
+<div class="catalog-divider"></div>
+
+ 
+<!--<section class="material-composer" aria-label="Material Composer">
+  <div class="mc-head">
+    <div class="mc-kicker">Material Composer</div>
+    <h2 class="mc-title">Choose tone + profile. Rotate the panel.</h2>
+    <p class="mc-lead">Click a tone above and a profile below to preview the exact combination.</p>
+  </div>
+
+  <div class="mc-stage">
+    <div class="mc-canvas-wrap">
+      <canvas id="mcCanvas" aria-label="3D concrete panel preview"></canvas>
+      <button class="mc-reset" type="button" id="mcReset">Reset</button>
+    </div>
+
+    <div class="mc-meta" aria-live="polite">
+      <div class="mc-row"><span>Tone</span> <strong id="mcTone">—</strong></div>
+      <div class="mc-row"><span>Profile</span> <strong id="mcProfile">—</strong></div>
+      <div class="mc-row"><span>Module</span> <strong>900 × 2800 mm</strong></div>
+      <div class="mc-row"><span>Thickness</span> <strong>10–12 mm</strong></div>
+    </div>
+  </div>
+</section>-->
+
+<div id="profiles"></div>
+
+
+<header class="catalog-head">
+<h2 data-i18n="concrete.profiles_title">Profiles</h2>
+<p class="catalog-sub" data-i18n="concrete.profiles_subtitle_full">Light and shadow, engineered — from minimal to expressive relief.</p>
+</header>
+<div class="scroll-invite" aria-hidden="true">
+  <span class="si-line"></span>
+  <span class="si-text">Explore available profiles</span>
+  <span class="si-line"></span>
+</div>
+
+
+<div id="surfaceRail" class="catalog-rail tall-rail profile-rail" aria-label="Concrete panels by profile">
+
+
+<article class="sample-card" data-profile="plain" tabindex="0"><div aria-hidden="true" class="sample-swatch" style="background-image: url('../Assets/profiles/plain.webp');"></div><h3>Plain</h3><p data-i18n="concrete.plain_desc">Clean mineral surface. Minimal rhythm.</p></article><article class="sample-card" data-profile="rectangular" tabindex="0"><div aria-hidden="true" class="sample-swatch" style="background-image: url('../Assets/profiles/rectangular.webp');"></div><h3>Rectangular</h3><p data-i18n="concrete.rectangular_desc">Architectural grooves. Crisp cadence.</p></article><article class="sample-card" data-profile="wave" tabindex="0"><div aria-hidden="true" class="sample-swatch" style="background-image: url('../Assets/profiles/wave.webp');"></div><h3>Wave</h3><p data-i18n="concrete.wave_desc">Soft modulation. Subtle movement in light.</p></article><article class="sample-card" data-profile="triangle" tabindex="0"><div aria-hidden="true" class="sample-swatch" style="background-image: url('../Assets/profiles/triangle.webp');"></div><h3>Triangle</h3><p data-i18n="concrete.triangle_desc">Sharper relief. Graphic shadow lines.</p></article><article class="sample-card" data-profile="sticks" tabindex="0"><div aria-hidden="true" class="sample-swatch" style="background-image: url('../Assets/profiles/sticks.webp');"></div><h3>Sticks</h3><p data-i18n="concrete.sticks_desc">Fine linear texture. Dense rhythm.</p></article><article class="sample-card" data-profile="rib" tabindex="0"><div aria-hidden="true" class="sample-swatch" style="background-image: url('../Assets/profiles/rib.webp');"></div><h3>Rib</h3><p data-i18n="concrete.rib_desc">Deep ribs. Strong depth and shadow.</p></article></div>
+
+</div>
+</section>
+<!-- End-of-page navigation CTAs -->
+
+<!-- Technical Specifications Section -->
+<section class="spec-section">
+  <div class="spec-section-inner">
+    <div class="spec-kicker" data-i18n="concrete.spec_section_kicker">Technical Details</div>
+    <h2 class="spec-title" data-i18n="concrete.spec_section_title">Architectural Precision, Lasting Impact</h2>
+    <p class="spec-lead" data-i18n="concrete.spec_section_lead">Engineered panels with exacting tolerances for seamless installation and enduring architectural presence.</p>
+    
+    <div class="spec-grid">
+      <div class="spec-card">
+        <div class="spec-icon">
+          <svg viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" fill="none">
+            <rect x="3" y="3" width="18" height="18"/>
+            <line x1="3" y1="9" x2="21" y2="9"/>
+            <line x1="9" y1="3" x2="9" y2="21"/>
+          </svg>
+        </div>
+        <div class="spec-card-title" data-i18n="concrete.spec_dimensions">Panel Dimensions</div>
+        <div class="spec-card-value">600mm × 1200-2400mm</div>
+        <p class="spec-card-note" data-i18n="concrete.spec_dimensions_note">Custom sizes on request</p>
+      </div>
+      
+      <div class="spec-card">
+        <div class="spec-icon">
+          <svg viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" fill="none">
+            <path d="M12 2L2 7l10 5 10-5-10-5z"/>
+            <path d="M2 17l10 5 10-5"/>
+            <path d="M2 12l10 5 10-5"/>
+          </svg>
+        </div>
+        <div class="spec-card-title" data-i18n="concrete.spec_thickness">Thickness</div>
+        <div class="spec-card-value">12-18mm</div>
+        <p class="spec-card-note">Lightweight architectural grade</p>
+      </div>
+      
+      <div class="spec-card">
+        <div class="spec-icon">
+          <svg viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" fill="none">
+            <circle cx="12" cy="12" r="3"/>
+            <path d="M12 1v6m0 6v6M1 12h6m6 0h6"/>
+          </svg>
+        </div>
+        <div class="spec-card-title" data-i18n="concrete.spec_finish_card">Surface Finishes</div>
+        <div class="spec-card-value" data-i18n="concrete.spec_finish_options">Smooth, Honed, Textured</div>
+        <p class="spec-card-note" data-i18n="concrete.spec_finish_note">Each finish creates unique texture</p>
+      </div>
+      
+      <div class="spec-card">
+        <div class="spec-icon">
+          <svg viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" fill="none">
+            <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/>
+            <polyline points="14 2 14 8 20 8"/>
+            <line x1="9" y1="15" x2="15" y2="15"/>
+          </svg>
+        </div>
+        <div class="spec-card-title" data-i18n="concrete.spec_install">Installation</div>
+        <div class="spec-card-value" data-i18n="concrete.spec_installation_method">Wall-mounted, Adhesive</div>
+        <p class="spec-card-note" data-i18n="concrete.spec_install_note">Wall or floor mounting systems</p>
+      </div>
+    </div>
+    
+    <div class="spec-actions">
+      <a href="#" class="spec-download" data-i18n="concrete.spec_download">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor">
+          <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+          <polyline points="7 10 12 15 17 10"/>
+          <line x1="12" y1="15" x2="12" y2="3"/>
+        </svg>
+        Download Full Specifications
+      </a>
+    </div>
+  </div>
+</section>
+
+<section class="end-cta-section">
+  <div class="end-portal">
+    <div class="end-portal-kicker">Continue explorarea</div>
+    <h2 class="end-portal-title">Descoperă mai mult</h2>
+    <p class="end-portal-lead">Materialele noastre funcționează împreună pentru a crea spații cu caracter distinct. Explorează celălalt univers sau vezi ambele în acțiune.</p>
+    <div class="end-portal-actions">
+      <a href="hardwood.html">Explorează Lemn Masiv</a>
+      <a href="projects.html">Vezi Toate Proiectele</a>
+    </div>
+  </div>
+</section>
+</main>
+
+<!-- Profile Details Overlay -->
+<div class="prof-overlay" id="profOverlay" aria-hidden="true" role="dialog" aria-label="Profile details">
+  <div class="prof-overlay-scrim" data-close="true" aria-hidden="true"></div>
+
+  <div class="prof-shell" role="document">
+    <header class="prof-head">
+      <div class="prof-head-left">
+        <div class="prof-type">Profile</div>
+        <h2 class="prof-title" id="profTitle">—</h2>
+        <div class="prof-sub" id="profSub"></div>
+      </div>
+
+      <div class="prof-head-right">
+        <button class="prof-close" type="button" id="profClose" aria-label="Close">✕</button>
+      </div>
+    </header>
+
+    <div class="prof-stage" aria-label="Profile preview">
+  <div class="prof-imgframe">
+    <img id="profImg" class="prof-img" alt="" />
+  </div>
+</div>
+
+    <div class="prof-specs" id="profSpecs" aria-label="Technical details"></div>
+  </div>
+</div>
+
+<footer class="site-footer" role="contentinfo">
+  <div class="footer-inner">
+    <div class="footer-block footer-brand">
+      <div class="footer-wordmark" data-i18n="footer.wordmark">Grisco</div>
+      <p class="footer-note" data-i18n="footer.note">Hardwood floors and architectural concrete panels, specified for refined interiors.</p>
+    </div>
+
+    <div class="footer-block footer-contact" data-i18n-aria="footer.contact_details_aria">
+      <div class="footer-title" data-i18n="footer.contact_title">Contact</div>
+      <p class="footer-line"><span class="footer-label" data-i18n="footer.contact_address_label">Address</span> <span data-i18n="footer.contact_address">Strada Grigore Gafencu 78 - 84, vila F2</span></p>
+      <p class="footer-line"><span class="footer-label" data-i18n="footer.contact_phone_label">Phone</span> <a href="tel:+40745517538" data-i18n="footer.contact_phone">+40 745 517 538</a></p>
+      <p class="footer-line"><span class="footer-label" data-i18n="footer.contact_email_label">Email</span> <a href="mailto:contact@grisco.ro" data-i18n="footer.contact_email">contact@grisco.ro</a></p>
+    </div>
+
+    <div class="footer-block footer-links" data-i18n-aria="footer.links_aria">
+      <div class="footer-title" data-i18n="footer.links_title">Explore</div>
+      <a class="footer-link" href="projects.html" data-i18n="footer.link_projects">Projects</a>
+      <a class="footer-link" href="hardwood.html" data-i18n="footer.link_hardwood">Hardwood</a>
+      <a class="footer-link" href="concrete.html" data-i18n="footer.link_concrete">Concrete</a>
+      <a class="footer-link" href="contact.html" data-i18n="footer.link_contact">Contact</a>
+    </div>
+  </div>
+
+  <!-- Social Media Links -->
+  <div class="footer-social">
+    <a href="https://www.instagram.com/grisco.ro" aria-label="Instagram" target="_blank" rel="noopener">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square" stroke-linejoin="miter"><rect x="2" y="2" width="20" height="20"/><circle cx="12" cy="12" r="4"/><circle cx="18" cy="6" r="1"/></svg>
+    </a>
+    <a href="https://www.facebook.com/grisco.ro" aria-label="Facebook" target="_blank" rel="noopener">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square" stroke-linejoin="miter"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+    </a>
+    <a href="https://www.linkedin.com/company/grisco" aria-label="LinkedIn" target="_blank" rel="noopener">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square" stroke-linejoin="miter"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+    </a>
+  </div>
+
+  <div class="footer-bottom">
+    <span data-i18n="footer.copyright">© 2026 Grisco. All rights reserved.</span>
+  </div>
+</footer>
+</footer>
+<script>
+(function () {
+  function initLoopRail(rail) {
+    if (!rail || rail.dataset.loopInit === "1") return;
+    rail.dataset.loopInit = "1";
+
+    // clone once to simulate continuity
+    const children = Array.from(rail.children);
+    children.forEach((node) => rail.appendChild(node.cloneNode(true)));
+
+    function measure() {
+      rail._half = rail.scrollWidth / 2;
+      // start near the middle for seamless wrap
+      rail.scrollLeft = rail._half;
+    }
+
+    function onScroll() {
+      const half = rail._half || (rail.scrollWidth / 2);
+      if (!half) return;
+
+      // "in between" feel: subtle but noticeable wrap thresholds
+      if (rail.scrollLeft < half * 0.55) rail.scrollLeft += half;
+      if (rail.scrollLeft > half * 1.45) rail.scrollLeft -= half;
+    }
+
+    rail.addEventListener("scroll", onScroll, { passive: true });
+    window.addEventListener("resize", () => {
+      clearTimeout(rail._rt);
+      rail._rt = setTimeout(measure, 120);
+    });
+
+    // allow trackpads/drag to feel slightly weighted
+    rail.style.scrollBehavior = "auto";
+    measure();
+  }
+
+  function init() {
+    document.querySelectorAll(".loop-rail[data-loop='true']").forEach(initLoopRail);
+  }
+
+  if (document.readyState === "loading") {
+    document.addEventListener("DOMContentLoaded", init);
+  } else {
+    init();
+  }
+})();
+</script>
+<script>
+(function(){
+  // Safe: body always exists, but guard anyway
+  const enter = sessionStorage.getItem('heroEnter');
+  if (enter && document.body) document.body.dataset.enter = enter;
+
+  const video = document.querySelector('.hero-video');
+  if (!video) return;
+
+  const tRaw = sessionStorage.getItem('heroVideoTime');
+  const rRaw = sessionStorage.getItem('heroVideoRatio');
+
+  if (tRaw == null && rRaw == null) return;
+
+  function apply(){
+    const dur = video.duration;
+    const t = parseFloat(tRaw);
+    const r = parseFloat(rRaw);
+
+    let target = 0;
+
+    // Prefer ratio if we have a real duration
+    if (Number.isFinite(r) && Number.isFinite(dur) && dur > 0) {
+      target = r * dur;
+    } else if (Number.isFinite(t)) {
+      target = t;
+    }
+
+    // Clamp (avoid setting exactly at end)
+    if (Number.isFinite(dur) && dur > 0) {
+      target = Math.max(0, Math.min(target, dur - 0.05));
+    } else {
+      target = Math.max(0, target);
+    }
+
+    try { video.currentTime = target; } catch(e) {}
+
+    video.play().catch(()=>{});
+
+    sessionStorage.removeItem('heroVideoTime');
+    sessionStorage.removeItem('heroVideoRatio');
+    sessionStorage.removeItem('heroEnter');
+  }
+
+  if (video.readyState >= 1) apply();
+  else video.addEventListener('loadedmetadata', apply, { once:true });
+})();
+</script>
+<script>
+(function(){
+  // Safe: body always exists, but guard anyway
+  const enter = sessionStorage.getItem('heroEnter');
+  if (enter && document.body) document.body.dataset.enter = enter;
+
+  const video = document.querySelector('.hero-video');
+  if (!video) return;
+
+  const tRaw = sessionStorage.getItem('heroVideoTime');
+  const rRaw = sessionStorage.getItem('heroVideoRatio');
+
+  if (tRaw == null && rRaw == null) return;
+
+  function apply(){
+    const dur = video.duration;
+    const t = parseFloat(tRaw);
+    const r = parseFloat(rRaw);
+
+    let target = 0;
+
+    // Prefer ratio if we have a real duration
+    if (Number.isFinite(r) && Number.isFinite(dur) && dur > 0) {
+      target = r * dur;
+    } else if (Number.isFinite(t)) {
+      target = t;
+    }
+
+    // Clamp (avoid setting exactly at end)
+    if (Number.isFinite(dur) && dur > 0) {
+      target = Math.max(0, Math.min(target, dur - 0.05));
+    } else {
+      target = Math.max(0, target);
+    }
+
+    try { video.currentTime = target; } catch(e) {}
+    video.play().catch(()=>{});
+
+    sessionStorage.removeItem('heroVideoTime');
+    sessionStorage.removeItem('heroVideoRatio');
+    sessionStorage.removeItem('heroEnter');
+  }
+
+  if (video.readyState >= 1) apply();
+  else video.addEventListener('loadedmetadata', apply, { once:true });
+})();
+</script>
+
+<script>
+(function(){
+  // --- Overlay data (FIX: use WEBP paths that exist) ---
+  const PROFILE_DATA = [
+    {"id":"plain","title":"Plain","subtitle":"plain surface","png":"../Assets/profiles/plain.png","thumb":"../Assets/profiles/plain.png","specs":[["panel weight","35 kg"],["panel thickness","10mm"],["use","indoor & outdoor"],["mass colouring","UV resistant"],["panel size","900 x 2800mm"]]},
+    {"id":"rectangular","title":"Rectangular","subtitle":"thick profile 4+6+2mm","png":"../Assets/profiles/rectangular.png","thumb":"../Assets/profiles/rectangular.png","specs":[["panel weight","39 kg"],["panel thickness","12mm"],["use","indoor & outdoor"],["mass colouring","UV resistant"],["panel size","900 x 2800mm"]]},
+    {"id":"rib","title":"Rib","subtitle":"thick profile 5mm","png":"../Assets/profiles/rib.png","thumb":"../Assets/profiles/rib.png","specs":[["panel weight","35 kg"],["panel thickness","11mm"],["use","indoor & outdoor"],["mass colouring","UV resistant"],["panel size","900 x 2800mm"]]},
+    {"id":"sticks","title":"Sticks","subtitle":"thin profile 5mm","png":"../Assets/profiles/sticks.png","thumb":"../Assets/profiles/sticks.png","specs":[["panel weight","35 kg"],["panel thickness","11mm"],["use","indoor & outdoor"],["mass colouring","UV resistant"],["panel size","900 x 2800mm"]]},
+    {"id":"triangle","title":"Triangle","subtitle":"various profile 6 + 2 + 4mm","png":"../Assets/profiles/triangle.png","thumb":"../Assets/profiles/triangle.png","specs":[["panel weight","35 kg"],["panel thickness","12mm"],["use","indoor & outdoor"],["mass colouring","UV resistant"],["panel size","900 x 2800mm"]]},
+    {"id":"wave","title":"Wave","subtitle":"thick + thin profile 5 + 3mm","png":"../Assets/profiles/wave.png","thumb":"../Assets/profiles/wave.png","specs":[["panel weight","35 kg"],["panel thickness","11mm"],["use","indoor & outdoor"],["mass colouring","UV resistant"],["panel size","900 x 2800mm"]]}
+  ];
+
+  const PROFILE_MAP = new Map(PROFILE_DATA.map(p => [p.id, p]));
+
+  const profOverlay = document.getElementById("profOverlay");
+  const profClose = document.getElementById("profClose");
+  const profTitle = document.getElementById("profTitle");
+  const profSub   = document.getElementById("profSub");
+  const profImg   = document.getElementById("profImg");
+  const profSpecs = document.getElementById("profSpecs");
+
+  if (!profOverlay || !profClose || !profTitle || !profImg || !profSpecs) return;
+
+  function openProfile(id){
+    const p = PROFILE_MAP.get(id);
+    if (!p) return;
+
+    profTitle.textContent = p.title;
+    profSub.textContent = p.subtitle || "";
+    profImg.src = p.png; // webp
+    profImg.alt = p.title + " profile preview";
+
+    const rows = (p.specs || []).map(([k,v]) => {
+      const label = k
+        .replace("panel weight","Panel weight")
+        .replace("panel thickness","Panel thickness")
+        .replace("panel size","Panel size")
+        .replace("mass colouring","Mass colouring")
+        .replace("use","Use");
+      return `<div class="prof-spec"><span>${label}</span><strong>${v}</strong></div>`;
+    }).join("");
+
+    profSpecs.innerHTML = `<div class="prof-specgrid">${rows}</div>`;
+
+    document.body.classList.add("prof-lock");
+    profOverlay.classList.add("is-open");
+    profOverlay.setAttribute("aria-hidden","false");
+  }
+
+  function closeProfile(){
+    profOverlay.classList.remove("is-open");
+    profOverlay.setAttribute("aria-hidden","true");
+    document.body.classList.remove("prof-lock");
+  }
+
+  profClose.addEventListener("click", closeProfile);
+  profOverlay.addEventListener("click", (e) => {
+    if (e.target && e.target.dataset && e.target.dataset.close === "true") closeProfile();
+  });
+  window.addEventListener("keydown", (e) => {
+    if (e.key === "Escape" && profOverlay.classList.contains("is-open")) closeProfile();
+  });
+
+  // --- Bind overlay opening to the profile rail (NO module dependencies) ---
+  const surfRail = document.getElementById("surfaceRail");
+  if (!surfRail) return;
+
+  let downX = 0, downY = 0, moved = false;
+
+  surfRail.addEventListener("pointerdown", (e) => {
+    moved = false;
+    downX = e.clientX;
+    downY = e.clientY;
+  }, {passive:true});
+
+  surfRail.addEventListener("pointermove", (e) => {
+    const dx = Math.abs(e.clientX - downX);
+    const dy = Math.abs(e.clientY - downY);
+    if (dx > 10 || dy > 10) moved = true;
+  }, {passive:true});
+
+  surfRail.addEventListener("click", (e) => {
+    if (moved) return;
+    const card = e.target.closest(".sample-card[data-profile]");
+    if (!card) return;
+    openProfile(card.dataset.profile);
+  });
+
+  surfRail.addEventListener("keydown", (e) => {
+    if (e.key !== "Enter" && e.key !== " ") return;
+    const card = e.target.closest(".sample-card[data-profile]");
+    if (!card) return;
+    e.preventDefault();
+    openProfile(card.dataset.profile);
+  });
+})();
+</script>
+
+<script type="module">
+import * as THREE from "three";
+import { OrbitControls } from "three/addons/controls/OrbitControls.js";
+
+(function () {
+  const canvas = document.getElementById("mcCanvas");
+  const toneOut = document.getElementById("mcTone");
+  const profOut = document.getElementById("mcProfile");
+  const resetBtn = document.getElementById("mcReset");
+
+  const toneRail = document.getElementById("toneRail");
+  const surfRail = document.getElementById("surfaceRail");
+
+  if (!canvas || !toneRail || !surfRail) return;
+  // --- helpers ---
+  function getBgUrl(el){
+    if (!el) return null;
+    const inline = el.style && el.style.backgroundImage ? el.style.backgroundImage : "";
+    const bg = (inline && inline !== "none") ? inline : getComputedStyle(el).backgroundImage;
+
+    // background-image can have multiple layers; grab last url(...)
+    const urls = [];
+    const reUrl = /url\(["']?(.*?)["']?\)/g;
+    let m;
+    while ((m = reUrl.exec(bg)) !== null) urls.push(m[1]);
+    return urls.length ? urls[urls.length - 1] : null;
+  }
+
+  function imgToCanvas(url){
+    return new Promise((resolve, reject) => {
+      const img = new Image();
+      img.crossOrigin = "anonymous";
+      img.onload = () => {
+        const c = document.createElement("canvas");
+        c.width = img.naturalWidth;
+        c.height = img.naturalHeight;
+        const ctx = c.getContext("2d", { willReadFrequently:true });
+        ctx.drawImage(img, 0, 0);
+        resolve({ c, ctx, w:c.width, h:c.height });
+      };
+      img.onerror = () => reject(new Error("Image failed: " + url));
+      img.src = url;
+    });
+  }
+
+  function averageColor(ctx, w, h){
+    const step = Math.max(8, Math.floor(Math.min(w,h) / 64));
+    let r=0,g=0,b=0,n=0;
+    for (let y=0; y<h; y+=step){
+      for (let x=0; x<w; x+=step){
+        const d = ctx.getImageData(x,y,1,1).data;
+        r+=d[0]; g+=d[1]; b+=d[2]; n++;
+      }
+    }
+    r/=n; g/=n; b/=n;
+    return new THREE.Color(r/255, g/255, b/255);
+  }
+
+  function makeHeightData(ctx, w, h){
+    const img = ctx.getImageData(0,0,w,h).data;
+    const out = new Uint8Array(w*h);
+    for (let i=0, p=0; i<img.length; i+=4, p++){
+      const r=img[i], g=img[i+1], b=img[i+2];
+      out[p] = (0.2126*r + 0.7152*g + 0.0722*b) | 0;
+    }
+    return out;
+  }
+
+  function dataToTexture(data, w, h){
+    const tex = new THREE.DataTexture(data, w, h, THREE.LuminanceFormat);
+    tex.needsUpdate = true;
+    tex.wrapS = tex.wrapT = THREE.RepeatWrapping;
+    tex.minFilter = THREE.LinearMipmapLinearFilter;
+    tex.magFilter = THREE.LinearFilter;
+    tex.generateMipmaps = true;
+    return tex;
+  }
+  function heightToNormalRGBA(height, w, h, strength){
+    // height: Uint8Array (0..255)
+    const out = new Uint8Array(w * h * 4);
+    const s = strength ?? 2.0;
+
+    function get(x,y){
+      x = Math.max(0, Math.min(w-1, x));
+      y = Math.max(0, Math.min(h-1, y));
+      return height[y*w + x] / 255;
+    }
+
+    for (let y=0; y<h; y++){
+      for (let x=0; x<w; x++){
+        const hl = get(x-1,y);
+        const hr = get(x+1,y);
+        const ht = get(x,y-1);
+        const hb = get(x,y+1);
+
+        const dx = (hr - hl) * s;
+        const dy = (hb - ht) * s;
+
+        let nx = -dx;
+        let ny = -dy;
+        let nz = 1.0;
+
+        const invLen = 1.0 / Math.sqrt(nx*nx + ny*ny + nz*nz);
+        nx *= invLen; ny *= invLen; nz *= invLen;
+
+        const p = (y*w + x) * 4;
+        out[p]   = ((nx * 0.5 + 0.5) * 255) | 0;
+        out[p+1] = ((ny * 0.5 + 0.5) * 255) | 0;
+        out[p+2] = ((nz * 0.5 + 0.5) * 255) | 0;
+        out[p+3] = 255;
+      }
+    }
+    return out;
+  }
+
+  function normalDataToTexture(rgba, w, h){
+    const tex = new THREE.DataTexture(rgba, w, h, THREE.RGBAFormat);
+    tex.needsUpdate = true;
+    tex.wrapS = tex.wrapT = THREE.RepeatWrapping;
+    tex.minFilter = THREE.LinearMipmapLinearFilter;
+    tex.magFilter = THREE.LinearFilter;
+    tex.generateMipmaps = true;
+    return tex;
+  }
+
+
+  // --- ADD: fallbacks so selection always updates even when pixel reads are blocked ---
+  function toneFallbackColor(title, url){
+    const key = (title || "").toLowerCase();
+
+    // matches the tone names in your file
+    if (key.includes("coquille")) return new THREE.Color(0.83, 0.79, 0.73);
+    if (key.includes("bross"))    return new THREE.Color(0.73, 0.75, 0.76);
+    if (key.includes("béton") || key.includes("beton")) return new THREE.Color(0.62, 0.63, 0.64);
+    if (key.includes("traffic"))  return new THREE.Color(0.64, 0.55, 0.42);
+    if (key.includes("rock"))     return new THREE.Color(0.58, 0.58, 0.56);
+    if (key.includes("terre"))    return new THREE.Color(0.60, 0.48, 0.40);
+    if (key.includes("graphite")) return new THREE.Color(0.28, 0.29, 0.30);
+    if (key.includes("quartz"))   return new THREE.Color(0.36, 0.37, 0.39);
+    if (key.includes("noir"))     return new THREE.Color(0.16, 0.16, 0.16);
+
+    const u = (url || "").toLowerCase();
+    if (u.includes("coquille")) return new THREE.Color(0.83, 0.79, 0.73);
+    if (u.includes("brosse"))   return new THREE.Color(0.73, 0.75, 0.76);
+    if (u.includes("beton"))    return new THREE.Color(0.62, 0.63, 0.64);
+    if (u.includes("traffic"))  return new THREE.Color(0.64, 0.55, 0.42);
+    if (u.includes("rock"))     return new THREE.Color(0.58, 0.58, 0.56);
+    if (u.includes("terre"))    return new THREE.Color(0.60, 0.48, 0.40);
+    if (u.includes("graphite")) return new THREE.Color(0.28, 0.29, 0.30);
+    if (u.includes("quartz"))   return new THREE.Color(0.36, 0.37, 0.39);
+    if (u.includes("noir"))     return new THREE.Color(0.16, 0.16, 0.16);
+
+    return new THREE.Color(0.73, 0.73, 0.73);
+  }
+
+  function proceduralHeightTexture(profileName){
+    const size = 256;
+    const lum = new Uint8Array(size * size);
+    const n = (profileName || "").toLowerCase();
+
+    for (let y = 0; y < size; y++){
+      for (let x = 0; x < size; x++){
+        let v = 128;
+
+        if (n.includes("rib")) {
+          const f = (Math.sin((x/size) * Math.PI * 18) + 1) * 0.5;
+          v = 80 + f * 140;
+        } else if (n.includes("rect")) {
+          const gx = (x % 32) < 16 ? 1 : 0;
+          const gy = (y % 32) < 16 ? 1 : 0;
+          v = (gx ^ gy) ? 200 : 60;
+        } else if (n.includes("wave")) {
+          const f = (Math.sin((x/size) * Math.PI * 10 + (y/size) * Math.PI * 2) + 1) * 0.5;
+          v = 70 + f * 150;
+        } else if (n.includes("sticks")) {
+          const f = (Math.sin(((x+y)/size) * Math.PI * 22) + 1) * 0.5;
+          v = 90 + f * 120;
+        } else if (n.includes("triangle")) {
+          const fx = (x % 48) / 48;
+          const fy = (y % 48) / 48;
+          const tri = (fx + fy < 1) ? (fx + fy) : (2 - (fx + fy));
+          v = 60 + tri * 180;
+        } else if (n.includes("plain")) {
+          v = 128;
+        } else {
+          v = 110 + (Math.sin(x*0.12) + Math.cos(y*0.10)) * 18;
+        }
+
+        lum[y*size + x] = Math.max(0, Math.min(255, v)) | 0;
+      }
+    }
+
+    return dataToTexture(lum, size, size);
+  }
+
+  // --- three scene ---
+  const renderer = new THREE.WebGLRenderer({ canvas, antialias:true, alpha:true });
+  renderer.setPixelRatio(Math.min(2, window.devicePixelRatio || 1));
+  renderer.outputColorSpace = THREE.SRGBColorSpace;
+
+  const scene = new THREE.Scene();
+  const camera = new THREE.PerspectiveCamera(35, 1, 0.1, 100);
+  camera.position.set(0.9, 0.45, 1.2);
+
+  const controls = new OrbitControls(camera, canvas);
+  controls.enableDamping = true;
+  controls.dampingFactor = 0.08;
+  controls.minDistance = 0.9;
+  controls.maxDistance = 2.2;
+  controls.target.set(0, 0.08, 0);
+
+  scene.add(new THREE.AmbientLight(0xffffff, 0.45));
+  const key = new THREE.DirectionalLight(0xffffff, 0.75);
+  key.position.set(2.2, 2.0, 1.8);
+  scene.add(key);
+  const fill = new THREE.DirectionalLight(0xffffff, 0.25);
+  fill.position.set(-2.0, 0.8, -1.6);
+  scene.add(fill);
+
+  const W = 1.0, H = 0.62, T = 0.04;
+  const segX = 220, segY = 140;
+
+  const group = new THREE.Group();
+  scene.add(group);
+
+  const box = new THREE.Mesh(
+    new THREE.BoxGeometry(W, H, T, 1, 1, 1),
+    new THREE.MeshStandardMaterial({ color: 0xbab5ad, roughness: 0.92, metalness: 0.0 })
+  );
+  box.position.z = -T/2;
+  group.add(box);
+
+  const frontGeo = new THREE.PlaneGeometry(W, H, segX, segY);
+  const frontMat = new THREE.MeshStandardMaterial({
+    color: 0xbab5ad,
+    roughness: 0.92,
+    metalness: 0.0,
+    displacementScale: 0.02
+  });
+  const front = new THREE.Mesh(frontGeo, frontMat);
+  front.position.z = 0.001;
+  group.add(front);
+
+  function resize(){
+    const rect = canvas.parentElement.getBoundingClientRect();
+    const w = Math.max(1, Math.floor(rect.width));
+    const h = Math.max(1, Math.floor(rect.height));
+    renderer.setSize(w, h, false);
+    camera.aspect = w / h;
+    camera.updateProjectionMatrix();
+  }
+  window.addEventListener("resize", resize);
+  resize();
+
+  async function applyToneFromCard(card){
+    const sw = card.querySelector(".sample-swatch");
+    const title = card.querySelector("h3")?.textContent?.trim() || "—";
+    const url = getBgUrl(sw);
+    if (!url) return;
+
+    toneOut.textContent = title;
+
+    // Always update instantly with a fallback color
+    const fallback = toneFallbackColor(title, url);
+    frontMat.color.copy(fallback);
+    box.material.color.copy(fallback);
+
+    // Then try real sampled color (works when canvas pixel reads are allowed)
+    try{
+      const { ctx, w, h } = await imgToCanvas(url);
+      const col = averageColor(ctx, w, h);
+      frontMat.color.copy(col);
+      box.material.color.copy(col);
+    } catch(e){
+      console.warn("Tone read failed (using fallback color):", e);
+    }
+  }
+
+    async function applyProfileFromCard(card){
+    const sw = card.querySelector(".sample-swatch");
+    const title = card.querySelector("h3")?.textContent?.trim() || "—";
+    const url = getBgUrl(sw);
+    if (!url) return;
+
+    profOut.textContent = title;
+
+    // Always show 3D displacement immediately (even if pixel read fails)
+    frontMat.displacementMap = proceduralHeightTexture(title);
+    // rotate 90° so profile runs across WIDTH (not along LENGTH)
+    frontMat.displacementMap.center.set(0.5, 0.5);
+    frontMat.displacementMap.rotation = Math.PI / 2;
+
+    // Then try real displacement from chosen profile image
+    try{
+      const { ctx, w, h } = await imgToCanvas(url);
+
+      // downscale for speed
+      const target = 512;
+      const scale = Math.min(1, target / Math.max(w, h));
+      const ww = Math.max(64, Math.floor(w * scale));
+      const hh = Math.max(64, Math.floor(h * scale));
+      const c2 = document.createElement("canvas");
+      c2.width = ww; c2.height = hh;
+      const x2 = c2.getContext("2d", { willReadFrequently:true });
+      x2.drawImage(ctx.canvas, 0, 0, ww, hh);
+
+      const heightData = makeHeightData(x2, ww, hh);
+      const heightTex = dataToTexture(heightData, ww, hh);
+
+      // rotate 90° so profile runs across WIDTH (not along LENGTH)
+      heightTex.center.set(0.5, 0.5);
+      heightTex.rotation = Math.PI / 2;
+
+      frontMat.displacementMap = heightTex;
+
+      const normalRGBA = heightToNormalRGBA(heightData, ww, hh, 3.0);
+      const normalTex = normalDataToTexture(normalRGBA, ww, hh);
+
+      // match normal map rotation
+      normalTex.center.set(0.5, 0.5);
+      normalTex.rotation = Math.PI / 2;
+
+      frontMat.normalMap = normalTex;
+      frontMat.normalScale.set(0.75, 0.75);
+
+      const n = title.toLowerCase();
+      frontMat.displacementScale =
+        n.includes("rib") ? 0.030 :
+        n.includes("rect") ? 0.028 :
+        n.includes("wave") ? 0.026 :
+        n.includes("sticks") ? 0.022 :
+        n.includes("triangle") ? 0.026 :
+        n.includes("plain") ? 0.010 :
+        0.016;
+
+      frontMat.needsUpdate = true;
+    } catch(e){
+      // Still apply a profile-based displacement scale for the procedural map
+      const n = title.toLowerCase();
+      frontMat.displacementScale =
+        n.includes("rib") ? 0.030 :
+        n.includes("rect") ? 0.028 :
+        n.includes("wave") ? 0.026 :
+        n.includes("sticks") ? 0.022 :
+        n.includes("triangle") ? 0.026 :
+        n.includes("plain") ? 0.010 :
+        0.016;
+
+      frontMat.needsUpdate = true;
+      console.warn("Profile read failed (using procedural displacement):", e);
+    }
+  }
+
+  function bindRail(rail, kind){
+    if (!rail) return;
+
+    let downX = 0, downY = 0, moved = false;
+
+    rail.addEventListener("pointerdown", (e) => {
+      moved = false;
+      downX = e.clientX;
+      downY = e.clientY;
+    }, { passive:true });
+
+    rail.addEventListener("pointermove", (e) => {
+      const dx = Math.abs(e.clientX - downX);
+      const dy = Math.abs(e.clientY - downY);
+      if (dx > 10 || dy > 10) moved = true;
+    }, { passive:true });
+
+    rail.addEventListener("pointerup", (e) => {
+      if (moved) return;
+      const card = e.target.closest(".sample-card");
+      if (!card) return;
+
+      rail.querySelectorAll(".sample-card").forEach(el => el.classList.remove("is-selected"));
+      card.classList.add("is-selected");
+
+      if (kind === "tone") applyToneFromCard(card);
+      if (kind === "profile") applyProfileFromCard(card);
+    });
+  }
+
+  bindRail(toneRail, "tone");
+  bindRail(surfRail, "profile");
+
+  // init selection
+  const firstTone = toneRail.querySelector(".sample-card");
+  const firstProf = surfRail.querySelector(".sample-card");
+  if (firstTone) { firstTone.classList.add("is-selected"); applyToneFromCard(firstTone); }
+  if (firstProf) { firstProf.classList.add("is-selected"); applyProfileFromCard(firstProf); }
+
+  resetBtn?.addEventListener("click", () => {
+    controls.reset();
+    controls.target.set(0, 0.08, 0);
+    camera.position.set(0.9, 0.45, 1.2);
+  });
+
+  (function tick(){
+    controls.update();
+    renderer.render(scene, camera);
+    requestAnimationFrame(tick);
+  })();
+})();
+</script>
+  
+
+
+
+
+  <!-- Sticky CTA -->
+  <a href="contact.html" class="sticky-cta" data-i18n="sticky_cta">Get a Quote</a>
+
+</body>
+</html>

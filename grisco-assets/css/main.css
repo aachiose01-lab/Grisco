@@ -1,0 +1,19 @@
+/* ==========================================================
+   GRISCO - Main Stylesheet
+   Modular architecture for better maintainability
+   ========================================================== */
+
+/* Base: Variables, Reset, Core Animations */
+@import url('base.css');
+
+/* Layout: Header, Navigation */
+@import url('layout.css');
+
+/* Components: Buttons, CTAs, Cards, etc. */
+@import url('components.css');
+
+/* Pages: Page-specific styles */
+@import url('pages.css');
+
+/* Responsive: Mobile-first media queries */
+@import url('responsive.css');
